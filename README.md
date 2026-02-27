@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=200&section=header&text=Laban%20Leploote&fontSize=50&fontColor=58a6ff&fontAlignY=38&desc=Data%20Scientist%20%7C%20ML%20Engineer%20%7C%20Python%20Developer&descColor=8b949e&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=200&section=header&text=Laban%20Leploote&fontSize=50&fontColor=58a6ff&fontAlignY=38&desc=Biostatistician%20%7C%20Data%20Scientist%20%7C%20ML%20Engineer%20%7C%20Python%20Developer&descColor=8b949e&descAlignY=58&animation=fadeIn" width="100%"/>
 
 <!-- TYPING ANIMATION -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+real+decisions.;Machine+Learning+%7C+Data+Analysis+%7C+Python;Building+tools+that+make+sense+of+numbers.)](https://git.io/typing-svg)
